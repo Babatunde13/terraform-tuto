@@ -50,7 +50,7 @@ variable "db" {
 }
 
 variable "db_exists" {
-  default = "false"
+  default     = "false"
   description = "If the DB previously exist"
-  type = string
+  type        = string
 }
